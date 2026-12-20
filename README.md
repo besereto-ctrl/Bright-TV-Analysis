@@ -13,6 +13,9 @@ This project analyses Bright TV data viewing from January to March to find out w
 
 # Tools used 
 -Databricks for cleaning and analysing data 
+
 -Microsoft Excel for pivot tables and charts  
+
 -Power BI for creating the charts 
+
 -Microsoft PowerPoint for presentation 
